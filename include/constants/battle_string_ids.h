@@ -398,8 +398,10 @@
 #define STRINGID_PKMNPICKEDUPGEMWITH	    397
 #define STRINGID_PKMNRAISEDDEFABILITY  	    398
 #define STRINGID_PKMNMULTITYPE              399
+#define STRINGID_DEFIANTINTIMIDATE  	    400
+#define STRINGID_DEFIANTRAISEDATK  	    401
 
-#define BATTLESTRINGS_COUNT                 400
+#define BATTLESTRINGS_COUNT                 402
 
 // This is the string id that gBattleStringsTable starts with.
 // String ids before this (e.g. STRINGID_INTROMSG) are not in the table,
