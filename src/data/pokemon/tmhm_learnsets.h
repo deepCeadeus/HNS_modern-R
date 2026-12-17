@@ -1201,6 +1201,7 @@ const union {
     } },
 
     [SPECIES_VENOMOTH] = { .learnset = {
+        .CALM_MIND = TRUE,
         .TOXIC = TRUE,
         .HIDDEN_POWER = TRUE,
         .SUNNY_DAY = TRUE,
@@ -7088,6 +7089,7 @@ const union {
     } },
 
     [SPECIES_BEAUTIFLY] = { .learnset = {
+        .CALM_MIND = TRUE,
         .TOXIC = TRUE,
         .HIDDEN_POWER = TRUE,
         .SUNNY_DAY = TRUE,
@@ -7114,6 +7116,7 @@ const union {
     } },
 
     [SPECIES_DUSTOX] = { .learnset = {
+        .CALM_MIND = TRUE,
         .TOXIC = TRUE,
         .HIDDEN_POWER = TRUE,
         .SUNNY_DAY = TRUE,
@@ -7571,6 +7574,7 @@ const union {
 
     [SPECIES_MASQUERAIN] = { .learnset = {
         .WATER_PULSE = TRUE,
+        .CALM_MIND = TRUE,
         .TOXIC = TRUE,
         .HIDDEN_POWER = TRUE,
         .SUNNY_DAY = TRUE,
