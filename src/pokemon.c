@@ -11235,6 +11235,8 @@ const u32 *GetMonSpritePalFromSpeciesAndPersonality(u16 species, u32 otId, u32 p
             || species == SPECIES_VAPOREON
             || species == SPECIES_JOLTEON
             || species == SPECIES_FLAREON
+            || species == SPECIES_GLACEON
+            || species == SPECIES_LEAFEON
             || species == SPECIES_REGICE
             || species == SPECIES_HERACROSS
             || species == SPECIES_HAUNTER
@@ -11286,6 +11288,8 @@ const struct CompressedSpritePalette *GetMonSpritePalStructFromOtIdPersonality(u
             || species == SPECIES_VAPOREON
             || species == SPECIES_JOLTEON
             || species == SPECIES_FLAREON
+            || species == SPECIES_GLACEON
+            || species == SPECIES_LEAFEON
             || species == SPECIES_REGICE
             || species == SPECIES_HERACROSS
             || species == SPECIES_HAUNTER

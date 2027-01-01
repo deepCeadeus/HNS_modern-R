@@ -3316,6 +3316,8 @@ extern const u32 gMonShinyPalette_Modern_Phanpy[];
 extern const u32 gMonShinyPalette_Modern_Lapras[];
 extern const u32 gMonShinyPalette_Modern_Tentacool[];
 extern const u32 gMonShinyPalette_Modern_Tentacruel[];
+extern const u32 gMonShinyPalette_Modern_Glaceon[];
+extern const u32 gMonShinyPalette_Modern_Leafeon[];
 
 // trainer sprites
 extern const u32 gTrainerFrontPic_Hiker[];
