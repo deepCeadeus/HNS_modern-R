@@ -9704,7 +9704,6 @@ u16 GetEvolutionTargetSpecies(struct Pokemon *mon, u8 mode, u16 evolutionItem)
                     targetSpecies = gEvolutionTable[species][i].targetSpecies;
                 }
                 break;
-            }
             case EVO_SPECIFIC_MON_IN_PARTY:
             {
                 for (j = 0; j < gPlayerPartyCount; ++j)
@@ -9717,6 +9716,9 @@ u16 GetEvolutionTargetSpecies(struct Pokemon *mon, u8 mode, u16 evolutionItem)
                 }
                 break;
             }
+            
+            }
+            
         }
         break;
     case EVO_MODE_TRADE:
